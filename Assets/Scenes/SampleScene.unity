@@ -171,7 +171,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &17789636
 NavMeshAgent:
@@ -439,7 +439,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &94591219
 NavMeshAgent:
@@ -595,7 +595,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &116962783
 NavMeshAgent:
@@ -853,7 +853,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!1 &126489257
 GameObject:
@@ -907,7 +907,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &126489260
 NavMeshAgent:
@@ -1063,7 +1063,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &162304008
 NavMeshAgent:
@@ -1219,7 +1219,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &165271618
 NavMeshAgent:
@@ -1375,7 +1375,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &167916314
 NavMeshAgent:
@@ -1619,6 +1619,11 @@ MonoBehaviour:
   roamSpeed: 10
   directionChangeInterval: 4
   followerMaterial: {fileID: 2100000, guid: 9346a63d50b239142bc19cb89f161de7, type: 2}
+  chaseRange: 15
+  fleeRange: 15
+  chaseSpeed: 13
+  fleeSpeed: 13
+  followerAdvantageThreshold: 2
 --- !u!114 &322776754
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1937,7 +1942,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &351561182
 NavMeshAgent:
@@ -2252,7 +2257,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &590249055
 NavMeshAgent:
@@ -2736,7 +2741,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &832680247
 NavMeshAgent:
@@ -3121,7 +3126,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &923421261
 NavMeshAgent:
@@ -3277,7 +3282,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1012253716
 NavMeshAgent:
@@ -3433,7 +3438,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1079327306
 NavMeshAgent:
@@ -3625,7 +3630,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1185947434
 NavMeshAgent:
@@ -3910,7 +3915,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1323453560
 NavMeshAgent:
@@ -4181,6 +4186,11 @@ MonoBehaviour:
   roamSpeed: 10
   directionChangeInterval: 4
   followerMaterial: {fileID: 2100000, guid: 6778213ff4e5c9544a6aff2dba6f21ea, type: 2}
+  chaseRange: 15
+  fleeRange: 15
+  chaseSpeed: 13
+  fleeSpeed: 13
+  followerAdvantageThreshold: 2
 --- !u!1 &1363829337
 GameObject:
   m_ObjectHideFlags: 0
@@ -4233,7 +4243,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1363829340
 NavMeshAgent:
@@ -4389,7 +4399,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1384933433
 NavMeshAgent:
@@ -4803,7 +4813,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1398754115
 NavMeshAgent:
@@ -5071,7 +5081,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1532456021
 NavMeshAgent:
@@ -5227,7 +5237,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1583662278
 NavMeshAgent:
@@ -5383,7 +5393,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1689399475
 NavMeshAgent:
@@ -5668,7 +5678,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1746412461
 NavMeshAgent:
@@ -5857,7 +5867,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &1777943703
 NavMeshAgent:
@@ -6142,7 +6152,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &2033574907
 NavMeshAgent:
@@ -6522,7 +6532,7 @@ MonoBehaviour:
   roamSpeed: 8
   directionChangeInterval: 3
   detectionRange: 5
-  followSpeed: 14
+  followSpeed: 17
   playerFollowMaterial: {fileID: 2100000, guid: 7e9899c77d449664abf8a6df29d3ec91, type: 2}
 --- !u!195 &2134948866
 NavMeshAgent:
